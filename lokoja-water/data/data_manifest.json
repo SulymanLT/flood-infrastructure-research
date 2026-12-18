@@ -1,0 +1,18 @@
+[
+  {
+    "variable": "AETI",
+    "asset": "projects/UNFAO/wapor/v3/L2-AETI-D",
+    "image_count": 252,
+    "band": "L2-AETI-D",
+    "scale_factor": 0.1,
+    "units": "mm/day",
+    "native_scale_m": 108.71044022780622,
+    "first_date": "2018-01-01",
+    "raw_type": {
+      "type": "PixelType",
+      "precision": "int",
+      "min": -32768,
+      "max": 32767
+    }
+  }
+]

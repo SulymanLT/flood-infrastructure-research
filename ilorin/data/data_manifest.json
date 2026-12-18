@@ -1,0 +1,82 @@
+[
+  {
+    "variable": "AETI",
+    "asset": "projects/UNFAO/wapor/v3/L2-AETI-D",
+    "image_count": 18,
+    "band": "L2-AETI-D",
+    "scale_factor": 0.1,
+    "units": "mm/day",
+    "native_scale_m": 108.71044022780622,
+    "first_date": "2021-05-01",
+    "raw_type": {
+      "type": "PixelType",
+      "precision": "int",
+      "min": -32768,
+      "max": 32767
+    }
+  },
+  {
+    "variable": "NPP",
+    "asset": "projects/UNFAO/wapor/v3/L2-NPP-D",
+    "image_count": 18,
+    "band": "L2-NPP-D",
+    "scale_factor": 0.001,
+    "units": "gC/m2/day",
+    "native_scale_m": 108.71044022780622,
+    "first_date": "2021-05-01",
+    "raw_type": {
+      "type": "PixelType",
+      "precision": "int",
+      "min": -32768,
+      "max": 32767
+    }
+  },
+  {
+    "variable": "E",
+    "asset": "projects/UNFAO/wapor/v3/L2-E-D",
+    "image_count": 18,
+    "band": "L2-E-D",
+    "scale_factor": 0.1,
+    "units": "mm/day",
+    "native_scale_m": 108.71044022780622,
+    "first_date": "2021-05-01",
+    "raw_type": {
+      "type": "PixelType",
+      "precision": "int",
+      "min": 0,
+      "max": 255
+    }
+  },
+  {
+    "variable": "T",
+    "asset": "projects/UNFAO/wapor/v3/L2-T-D",
+    "image_count": 18,
+    "band": "L2-T-D",
+    "scale_factor": 0.1,
+    "units": "mm/day",
+    "native_scale_m": 108.71044022780622,
+    "first_date": "2021-05-01",
+    "raw_type": {
+      "type": "PixelType",
+      "precision": "int",
+      "min": 0,
+      "max": 255
+    }
+  },
+  {
+    "variable": "I",
+    "asset": "projects/UNFAO/wapor/v3/L2-I-D",
+    "image_count": 18,
+    "band": "L2-I-D",
+    "scale_factor": 0.1,
+    "units": "mm/day",
+    "native_scale_m": 108.71044022780622,
+    "first_date": "2021-05-01",
+    "raw_type": {
+      "type": "PixelType",
+      "precision": "int",
+      "min": 0,
+      "max": 255
+    }
+  }
+]
