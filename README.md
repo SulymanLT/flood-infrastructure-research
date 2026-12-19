@@ -6,6 +6,19 @@ What can a satellite observation tell us about a flood at a river confluence? Ne
 
 ![Annual precipitation, evapotranspiration and local water balance near Lokoja](lokoja-water/01_Annual_water_accounting.png)
 
+## Six flood research pilots
+
+Each repository includes a study protocol or methods description, source retrieval code, an aggregate results table and a figure that can be regenerated offline with `python check.py`. The full analyses require the source datasets.
+
+| Research question | Case and evidence |
+|---|---|
+| [How much does hospital availability matter?](https://github.com/SulymanLT/FloodAccess-Africa-Europe) | Ahr Valley, Germany. Removing an evacuated hospital lengthened modeled routes for 14 of the 25 settlements still connected after screening roads for damage. |
+| [Can a terrain threshold transfer between floods?](https://github.com/SulymanLT/Lokoja-Terrain-Flood-Footprint) | Lokoja, Nigeria. Thresholds fitted in 2012 and tested on a 2022 satellite footprint reveal a trade-off between capturing mapped cells and selecting unmarked terrain. |
+| [When does an ensemble beat persistence?](https://github.com/SulymanLT/FloodForecast-Benchmark) | Upper Ohio basin, USA. Removing one forecast issue could reverse the September score comparison. |
+| [How does response capacity change the value of a warning?](https://github.com/SulymanLT/FloodWarning-DecisionLab) | Four US gauges. Retrospective high-flow decisions under a shared limit on daily actions. |
+| [Can satellite maps resolve conditions at a railway station?](https://github.com/SulymanLT/RailFlood-Intelligence) | Lidlington, England. The exclusion mask prevented classification within 240 m on three dates. |
+| [How does modeled flood exposure vary across scenarios?](https://github.com/SulymanLT/FloodClimate-CMIP6) | Lokoja, Nigeria. A single climate-model chain, nine GIRI layers and 48 matched road comparisons. The road analysis uses archived intersections. |
+
 ## Independent studies
 
 | Study | Evidence | Main result |
